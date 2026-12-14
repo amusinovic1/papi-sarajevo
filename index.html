@@ -104,6 +104,23 @@ html:has(#dish-dialog[open]){overflow:hidden}
 }
 
 .original-price{color:#aa9b8d;font-size:.78rem;font-weight:400;margin-right:8px}.menu-item-price{justify-content:flex-start}.dish-arrow{margin-left:auto}.filters{gap:4px}.filters button{padding-inline:13px}
+
+.reviews{border-top:1px solid var(--line)}
+.reviews-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:35px}
+.reviews-heading h2{margin-top:18px;font-size:clamp(2.6rem,4.5vw,4.9rem)}
+.reviews-heading>p{color:#bfb2a4;font-size:.88rem;line-height:1.8;max-width:320px}
+.reviews a{text-decoration:underline;text-underline-offset:4px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.review-card{display:flex;flex-direction:column;margin:0;padding:28px;background:#1c1713;border:1px solid #ffffff24;border-radius:10px}
+.review-stars{color:#ff985c;letter-spacing:.15em;font-size:1.1rem}
+.review-card blockquote{margin:24px 0 32px;flex:1;font:400 clamp(1.3rem,1.8vw,1.65rem)/1.45 DM,Arial,sans-serif;letter-spacing:-.025em}
+.review-card figcaption{display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px solid var(--line);font-size:.86rem}
+.review-avatar{width:36px;height:36px;display:grid;place-items:center;background:#38271e;color:#ffb084;border-radius:50%;flex-shrink:0}
+.review-card figcaption strong,.review-card figcaption small{display:block}
+.review-card figcaption small{font-size:.74rem;color:#b5a394;margin-top:4px}
+.review-card figcaption a{margin-left:auto;color:#c4b4a5;font-size:.75rem;padding-block:14px}
+.reviews>.text-link{max-width:220px;margin-top:22px}
+@media(max-width:900px){.reviews-grid{grid-template-columns:1fr}.reviews-heading{display:block}.reviews-heading>p{margin-top:22px;max-width:none}.review-card blockquote{margin-block:18px 24px}.review-card{padding:24px}}
 </style>
   
 </head>
@@ -111,7 +128,7 @@ html:has(#dish-dialog[open]){overflow:hidden}
 <a class="skip" href="#meni">Preskoči na meni</a>
 <header class="header">
  <a href="#" class="logo" aria-label="PAPI početna">PAPI<span>BURGER & SANDWICH BAR</span></a>
- <nav aria-label="Glavna navigacija" id="navigation"><a href="#meni">Naš meni</a><a href="#lokacija">Pronađi nas</a></nav>
+ <nav aria-label="Glavna navigacija" id="navigation"><a href="#meni">Naš meni</a><a href="#recenzije">Recenzije</a><a href="#lokacija">Pronađi nas</a></nav>
  <div class="header-actions"><a class="button small" href="https://korpa.ba/partner/papi-burger-sandwich-bar-sarajevo" target="_blank" rel="noopener">Naruči na Korpi <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8ZM9 8V6a3 3 0 0 1 6 0v2"/></svg></a><button class="menu-toggle" aria-label="Otvori navigaciju" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button></div>
 </header>
 <main>
@@ -135,6 +152,7 @@ html:has(#dish-dialog[open]){overflow:hidden}
   <div class="menu-footer"><span>IMAŠ PITANJE O SASTOJCIMA ILI ALERGENIMA?</span><a href="tel:+38733875555">Pozovi PAPI: 033 875 555</a></div>
  </section>
 
+<section class="reviews section" id="recenzije" aria-labelledby="reviews-title"><div class="reviews-heading"><div><p class="eyebrow">RIJEČ GOSTIJU</p><h2 id="reviews-title">ZALOGAJ KOJI<br>OSTAVLJA <span class="hot">UTISAK.</span></h2></div><p>Izdvojeni citati recenzija s 5 zvjezdica.<br>Google recenzije prikazane na <a href="https://www.top-rated.online/cities/Stupsko%2BBrdo/place/p/13860216/PAPI%2BBurger%2B%26%2BSandwich%2BBar%2BSarajevo" target="_blank" rel="noopener">Top-Rated.Online</a>.</p></div><div class="reviews-grid"><figure class="review-card"><div class="review-stars" role="img" aria-label="Ocjena 5 od 5">★★★★★</div><blockquote><p>„Najbolji burgeri i usluga! ❤️”</p></blockquote><figcaption><span class="review-avatar" aria-hidden="true">M</span><span><strong>Maida M.</strong><small>Google recenzija</small></span><a href="https://www.top-rated.online/cities/Stupsko%2BBrdo/place/p/13860216/PAPI%2BBurger%2B%26%2BSandwich%2BBar%2BSarajevo" target="_blank" rel="noopener" aria-label="Pročitaj izvor recenzije autora Maida M.">Izvor</a></figcaption></figure><figure class="review-card"><div class="review-stars" role="img" aria-label="Ocjena 5 od 5">★★★★★</div><blockquote><p>„Trenutno najukusniji i najbolji Burgeri u Sarajevu…”</p></blockquote><figcaption><span class="review-avatar" aria-hidden="true">A</span><span><strong>Arnes</strong><small>Google recenzija</small></span><a href="https://www.top-rated.online/cities/Stupsko%2BBrdo/place/p/13860216/PAPI%2BBurger%2B%26%2BSandwich%2BBar%2BSarajevo" target="_blank" rel="noopener" aria-label="Pročitaj izvor recenzije autora Arnes">Izvor</a></figcaption></figure><figure class="review-card"><div class="review-stars" role="img" aria-label="Ocjena 5 od 5">★★★★★</div><blockquote><p>„Predobra hrana i odlični radnici čine ovo mjesto must-go destinacijom…”</p></blockquote><figcaption><span class="review-avatar" aria-hidden="true">M</span><span><strong>Mr A.</strong><small>Google recenzija</small></span><a href="https://www.top-rated.online/cities/Stupsko%2BBrdo/place/p/13860216/PAPI%2BBurger%2B%26%2BSandwich%2BBar%2BSarajevo" target="_blank" rel="noopener" aria-label="Pročitaj izvor recenzije autora Mr A.">Izvor</a></figcaption></figure></div><a class="text-link" href="https://www.top-rated.online/cities/Stupsko%2BBrdo/place/p/13860216/PAPI%2BBurger%2B%26%2BSandwich%2BBar%2BSarajevo" target="_blank" rel="noopener">Pročitaj sve recenzije</a></section>
  <section class="location section" id="lokacija"><div class="location-copy reveal"><p class="eyebrow">VIDIMO SE NA STUPU</p><h2>GLAD ZNA<br><span class="hot">ADRESU.</span></h2><address>Džemala Bijedića 279J<br>Bulevar, Stup · Sarajevo</address><div class="contact-links"><a href="tel:+38733875555">033 875 555</a><a href="https://www.instagram.com/papi.grillandsnackbar/" target="_blank" rel="noopener">@papi.grillandsnackbar</a></div><a class="button outline-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.8403403%2C18.3232298&amp;destination_place_id=ChIJ6a8-hzLLWEcRwZ0CijrisDw" target="_blank" rel="noopener">Pokaži put <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></a><p class="hours-note">Radno vrijeme i dostupnost provjeri na Korpi ili pozivom.</p></div><div class="location-map"><iframe title="PAPI Burger & Sandwich Bar na Google mapi" src="https://maps.google.com/maps?q=43.8403403,18.3232298&amp;z=18&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a class="map-label" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.8403403%2C18.3232298&amp;destination_place_id=ChIJ6a8-hzLLWEcRwZ0CijrisDw" target="_blank" rel="noopener"><strong>PAPI</strong><span>DŽEMALA BIJEDIĆA 279J<br>POKAŽI PUT ↗</span></a></div></section>
  <section class="faq section"><p class="eyebrow">PRIJE PRVOG ZALOGAJA</p><div><details><summary>Kako mogu naručiti?<span>+</span></summary><p>Odaberi jelo pa otvori <a href="https://korpa.ba/partner/papi-burger-sandwich-bar-sarajevo" target="_blank" rel="noopener">PAPI na Korpi</a> za dostavu. Za preuzimanje pozovi <a href="tel:+38733875555">033 875 555</a>.</p></details><details><summary>Gdje mogu vidjeti cijeli meni?<span>+</span></summary><p>Ovdje možeš pregledati kompletnu ponudu. Trenutnu dostupnost i narudžbe provjeri na <a href="https://korpa.ba/partner/papi-burger-sandwich-bar-sarajevo" target="_blank" rel="noopener">PAPI profilu na Korpi</a>.</p></details><details><summary>Šta ako imam alergiju ili posebne zahtjeve?<span>+</span></summary><p>Prije naručivanja direktno kontaktiraj restoran. Opisi na ovoj stranici nisu potpuna deklaracija alergena; provjeri sastojke i mogućnost unakrsnog kontakta s osobljem.</p></details></div></section>
 </main>
